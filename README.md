@@ -11,7 +11,7 @@ Second Year IT Engineering Student at PCCOER (SPPU)
 
 ## Current Learning
 - Finlatics Machine Learning Program (Ongoing)
-- Google Cloud Skills Boost (210+ XP)
+- Google Cloud Skills Boost
 
 ## Projects
 - EcoSocial Credit Platform (In Progress)
